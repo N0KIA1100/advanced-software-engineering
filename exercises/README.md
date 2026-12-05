@@ -13,13 +13,10 @@
 ## ساختار پوشه‌ها
 
 ```
-game-service/
     game_service.py
-    requirements.txt
-order-service/
     order_service.py
     requirements.txt
-README.md
+    README.md
 ```
 
 ## آدرس‌های آنلاین
